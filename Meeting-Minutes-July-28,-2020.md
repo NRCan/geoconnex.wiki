@@ -17,7 +17,7 @@
 3. ~Backlog review~
 4. Strategy and actions
 
-##Minutes
+## Minutes
 
 Eric:
 
@@ -54,15 +54,13 @@ Boyan:
   - get opinions on how much and if a new stream network would link to other data
   - implies an internet of water for Canada, feasibility
 
-	
-	
 ## Open Discussion Topics
 
 - knowledge graph query backend with geoconnex
 - vision of the project was a more modern implementation of what Eric has done
   - USGS to lead???
 
-###Links of interest
+### Links of interest
 * https://esip-slack-invite.herokuapp.com/
 * https://www.freshwateralliance.ca/canada_water_agency
 * https://news.usask.ca/articles/research/2020/new-canada-water-agency-to-provide-solutions-for-emerging-water-crisisexpert-panel.php
