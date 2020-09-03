@@ -44,6 +44,6 @@ Boyan:
   - Internet of water for Canada across border poll shows overwhelming support
 
 ## Actions
-Change to Geoconnex from GSIP - (Joost) Done
-Early Sept for next meeting - (Joost) Done
-Share workshop review doc with group - (Boyan)
+* Change to Geoconnex from GSIP - (Joost) Done
+* Early Sept for next meeting - (Joost) Done
+* Share workshop review doc with group - (Boyan)
