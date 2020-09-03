@@ -24,6 +24,9 @@ Eric:
 
 Dave:
 
+- Overview/demo of geoconnex.us
+  - some links to related presentations and publications on the site
+  - note: info.geoconnex.us is implemented using pygeoapi
 
 Gregory:
 
@@ -36,8 +39,11 @@ Jim Kreft:
 
 Boyan: 
 
-
+- presented workshop overview and results
+  - 54 people attended
+  - Internet of water for Canada across border poll shows overwhelming support
 
 ## Actions
 Change to Geoconnex from GSIP - (Joost) Done
 Early Sept for next meeting - (Joost) Done
+Share workshop review doc with group - (Boyan)
