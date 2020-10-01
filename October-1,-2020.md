@@ -13,10 +13,12 @@
 
 ## Agenda
 
-1. Round table of progress
-2. Demo’s
-3. ~Backlog review~
-4. Strategy and actions
+1. Review action items from last meeting (see https://github.com/NRCan/geoconnex/wiki/September-1,-2020)
+2. Round table of progress
+3. Demo’s
+4. Backlog review
+5. Strategy and actions
+
 
 ## Minutes
 
