@@ -57,5 +57,10 @@
         * Boyan - link based on rivers too
           * we need to update our Canadian node advertising that these features are available (our landing page)
 
+### Links from chat
+* Dave: http://www.locationindex.org/home.html 
+* Eric: https://open.canada.ca/data/en/dataset/a4b190fe-e090-4e6d-881e-b87956c07977
+* Dave: https://info.geoconnex.us/collections/nat_aq/items
+
 ## Actions
 * Early Dec for next meeting - (Joost)
