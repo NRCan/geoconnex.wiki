@@ -5,7 +5,6 @@
 - Joost van Ulden (NRCan)
 - Eric Boisvert (NRCan)
 - David Blodgett (USGS)
-- Gregory Petrochenkov (USGS)
 - Boyan Brodaric (NRCan)
 - Jim Kreft (USGS)
 - Kyle Onda (Duke)
