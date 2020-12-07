@@ -23,11 +23,11 @@
 Eric B.
 
 - some traction on the linked data front - the internet of water
- - Boyan: meeting set up with data stream group - want to talk GWML (standard), a good sign
-  - Jim: data streams have been using for a JSON format, agreed this is a good thing
-  - Boyan: we may need to move faster toward a JSON-LD encoding of GWML
-   - ontology friendly encoding needed
-   - there is more incentive now to pursue this
+  - Boyan: meeting set up with data stream group - want to talk GWML (standard), a good sign
+    - Jim: data streams have been using for a JSON format, agreed this is a good thing
+    - Boyan: we may need to move faster toward a JSON-LD encoding of GWML
+      - ontology friendly encoding needed
+      - there is more incentive now to pursue this
 		
 Jim K.
 
@@ -35,34 +35,34 @@ Jim K.
 - sensor things endpoint by March
 - OGC Features API working over available data in progress
 - Boyan: will sensor things replace SOS services?
- - Jim: no, we don’t have SOS services
-  - We’ll use frost service or 52 North solutions
-  - Sensor things for all time series data (14K data streams)
- - Boyan: we are still SOS, need to move towards sensor things
- - Kyle: I’ve been working with sensor things API quite a bit
- - Dave: Describes EDR (Environmental data retrieval - it’s a SWG)
-  - query API for features
-  - Boyan: how does it compare the sensor things?
-   - they are complimentary
-   - we need to decide what we are going to standardize on for the cross-border work
-   - we need to meet and discuss before deciding (ACTION - meeting)
-   - Dave: looking for more hydroDWG topics - so perhaps we discuss the mappings between EDR and SoS (as per 52 North solution - which does both)
+  - Jim: no, we don’t have SOS services
+   - We’ll use frost service or 52 North solutions
+   - Sensor things for all time series data (14K data streams)
+  - Boyan: we are still SOS, need to move towards sensor things
+  - Kyle: I’ve been working with sensor things API quite a bit
+  - Dave: Describes EDR (Environmental data retrieval - it’s a SWG)
+    - query API for features
+    - Boyan: how does it compare the sensor things?
+      - they are complimentary
+      - we need to decide what we are going to standardize on for the cross-border work
+      - we need to meet and discuss before deciding (ACTION - meeting)
+    - Dave: looking for more hydroDWG topics - so perhaps we discuss the mappings between EDR and SoS (as per 52 North solution - which does both)
 
-- David B. 
+David B. 
 
- - national reference gauge set work - pulling USGS gauge set and updating registry for surface water gauges - will use this for wells and other types in the future
- - EDR is going to be put forward for a vote at the OGC member meeting
- - will lead a session at GeoSemantics DWG to share SELFIE
- - main-stems is released
+- national reference gauge set work - pulling USGS gauge set and updating registry for surface water gauges - will use this for wells and other types in the future
+- EDR is going to be put forward for a vote at the OGC member meeting
+- will lead a session at GeoSemantics DWG to share SELFIE
+- main-stems is released
   - Boyan: is that paper available?
-   - Dave: yes: 
-   - https://www.sciencedirect.com/science/article/pii/S1364815220309841?via%3Dihub 
-   - https://doi.org/10.1016/j.envsoft.2020.104927
-    - Boyan: I can forward to Marks previous group
+    - Dave: yes: 
+    - https://www.sciencedirect.com/science/article/pii/S1364815220309841?via%3Dihub 
+    - https://doi.org/10.1016/j.envsoft.2020.104927
+      - Boyan: I can forward to Marks previous group
 - national weather service moving forward with next-generation water modelling framework
- - hy features based C++ system for water modelling
- - intention to extend it to full physics modelling
- - have a talk at AGU in a session about the national water model
+  - hy features based C++ system for water modelling
+  - intention to extend it to full physics modelling
+  - have a talk at AGU in a session about the national water model
 
 Kyle O.
 
