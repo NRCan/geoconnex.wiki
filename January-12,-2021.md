@@ -8,7 +8,7 @@
 - Boyan Brodaric (NRCan)
 - Jim Kreft (USGS)
 - Kyle Onda (Duke)
-- Mark Sondheim (NRCan)
+- ~Mark Sondheim (NRCan)~
 
 ## Agenda
 
