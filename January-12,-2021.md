@@ -25,4 +25,4 @@
 
 
 ## Actions
-* February 12th for next meeting - Joost
+* February 9th for next meeting - Joost
