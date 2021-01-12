@@ -12,7 +12,7 @@
 
 ## Agenda
 
-1. Review action items from the last meeting (see https://github.com/NRCan/geoconnex/wiki/December-1,-2020)
+1. Review action items from the last meeting (see https://github.com/NRCan/geoconnex/wiki/January-12,-2021)
 2. Round table of progress
 3. Demo’s
 4. Backlog review
