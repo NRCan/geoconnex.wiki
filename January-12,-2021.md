@@ -4,7 +4,7 @@
 
 - Joost van Ulden (NRCan)
 - Eric Boisvert (NRCan)
-- David Blodgett (USGS)
+- ~David Blodgett (USGS)~
 - Boyan Brodaric (NRCan)
 - Jim Kreft (USGS)
 - Kyle Onda (Duke)
@@ -20,9 +20,34 @@
 
 ## Minutes
 
+Eric: 
+* OGC API on GIN Cache
+    * Next step is to create JSON encoding in output (GWML>JSON)
+* Certificate on GeoConnex expired, Heryk is fixing
+
+Boyan:
+* No significant updates
+* We need a sensor things interface
+    * Eric, yes this is on our to-do list
+        * Contractor is looking at it
+
+Jim:
+* Sensor things implementation on AWS now
+* Have an additional budget that can be used to do some additional cross-border work
+
+Kyle:
+* Upload interface for sensor things on FROST server
+* Our fork of pygeoapi to support persistent identifier isn’t merged yet (info.geoconnex.us)
+* issue in GeoConnex repo about a grant (50-100K) for great lakes work
+    * Organizations on either side of the border - March 12th is the deadline for the project proposal
+    * I will draft a proposal
+        * Boyan, we can write a letter of support as a partner
+
+Joost: 
+* Need to set up meeting to revisit harvester
 
 ### Links from chat
-
+* http://info.geoconnex.us
 
 ## Actions
 * February 9th for next meeting - Joost
