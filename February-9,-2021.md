@@ -22,7 +22,7 @@
 
 Boyan:
 - lots of interest in our work, in the Groundwater Network but also in general in linked data
-    - PID concept meeting with Datastream/Gordon Foundation
+    - PID concept meeting with Datastream/Gordon Foundation this week
 - GWML 2.0 version has been released!
 
 Mark:
