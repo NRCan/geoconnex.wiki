@@ -26,18 +26,17 @@ Boyan:
 - GWML 2.0 version has been released!
 
 Mark:
-- Looking into what  Stats Canada done with building footprints using linked data
+- Looking into what  Stats Canada has done with building footprints using linked data
 
 Kyle:
 - First draft of Great Lakes proposal… feedback?
     - could be a way to structure a coordinated activity between us
     - Boyan: needs more motivational framing
         - Can you circulate another version? We can provide feedback prior to final due March 12th
-        - Kyle: need more work on the contributions from external organization section
+        - Kyle: need more work on the contributions from the external organization section
             - Boyan: we will be testing on our side
-            - Kyle: please review “Personnel” section, and then a letter of support by March 12th
+            - Kyle: please review the “Personnel” section, and then a letter of support by March 12th
                 - Boyan: let us know what should be in the letter of support
-                - Kyle to provide list of inputs into letter of support
 
 Jim:
 - Data mapping work in XML/JSON well funded
@@ -50,4 +49,5 @@ Jim:
 * https://gin.gw-info.net/service/gin/sos2/timeseries/natres?ID=ab.mon.264&header=off&locale=en&datasource=
 
 ## Actions
+* Kyle to provide a list of inputs into the letter of support and circulate revised proposal
 * March 2nd for next meeting - Joost
