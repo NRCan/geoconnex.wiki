@@ -2,7 +2,8 @@
 
 ## Meeting Minutes
 
-* February 9, 2021 **Scheduled**
+* [March 2, 2021](https://github.com/NRCan/geoconnex/wiki/March-2,-2021)
+* [February 9, 2021](https://github.com/NRCan/geoconnex/wiki/February-9,-2021)
 * [January 12, 2021](https://github.com/NRCan/geoconnex/wiki/January-12,-2021)
 * [December 1, 2020](https://github.com/NRCan/geoconnex/wiki/December-1,-2020)
 * [November 13, 2020](https://github.com/NRCan/geoconnex/wiki/November-13,-2020)
