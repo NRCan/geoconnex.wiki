@@ -55,7 +55,6 @@ Simon:
 
 ## Chat links
 - https://labs.waterdata.usgs.gov/sta/v1.1/
-- https://labs.waterdata.usgs.gov/sta/v1.1/ 
 
 ## Actions
 - Next meeting is scheduled for September 14th
