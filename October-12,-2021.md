@@ -1,4 +1,25 @@
-GCConnex Updates - Oct 12, 2021
+# Progress updates on Geoconnex development
+
+## Attending
+
+- Joost van Ulden (NRCan)
+- Eric Boisvert (NRCan)
+- David Blodgett (USGS)
+- Boyan Brodaric (NRCan)
+- Jim Kreft (USGS)
+- Kyle Onda (Duke)
+- Mark Sondheim (NRCan)
+- Simon G. (NRCan)
+
+## Agenda
+
+1. Review action items from the last meeting (see https://github.com/NRCan/geoconnex/wiki/)
+2. Round table of progress
+3. Demo’s
+4. Backlog review
+5. Strategy and actions
+
+## Minutes
 
 Dave:
 
@@ -17,7 +38,6 @@ Dave:
         - Can USGS contribute to the workshop?
             - Dave: probably someone in Jim’s group…
                 - Jim: Candice could contribute (information, demo)
-        - 
 
 Eric:
 
@@ -34,86 +54,25 @@ Boyan:
 
 - As above
 
-Mark S.:
-
-- 
-
-Kyle O.:
+Kyle:
 
 - Geoconnex work is starting this week
 - Will be deploying the Gleaner harvester
 - Let’s add Ben to the meetings
-- Boyan: 
-    - we should broaden the connections across the border
+- Boyan: should work to broaden the connections across the border
 
-Simon G.:
+Simon:
 
 - public end point (https://sta.geosciences.ca)
 - working STA provider for pygeoapi 
     - running into some issues, Kyle to assist
 
+### Links from chat:
 
-
-Chat Notes:
-
-Eric Boisvert to Everyone (10:07 AM)
-I have a few questions regarding ontology because I could not keep track of the conversation
-
-Boyan Brodaric to Everyone (10:07 AM)
-me too - a few questions for dave
-
-Eric Boisvert to Everyone (10:07 AM)
-and are you referencing EDR ?
-
-Eric Boisvert to Everyone (10:13 AM)
-reminds me "ipv4 will be dead in …."
-nope
-did not get it
-
-Jim Kreft to Everyone (10:22 AM)
-https://labs.waterdata.usgs.gov/sta/v1.1/
-
-Eric Boisvert to Everyone (10:23 AM)
-Simon mentionned a bottleneck with large datasets ?
-
-Boyan Brodaric to Everyone (10:24 AM)
-fast for me
-
-Eric Boisvert to Everyone (10:25 AM)
-yup: turned off VPN and it works
-https filtering ?
-still that https://labs.waterdata.usgs.gov/sta/v1.1/FeaturesOfInterest('ee2488e6-1b24-11ec-9bc6-bf1f0a087f95' error (missing closing parenthesis)
-
-Eric Boisvert to Everyone (10:27 AM)
-https://labs.waterdata.usgs.gov/sta/v1.1/FeaturesOfInterest('ee2488e6-1b24-11ec-9bc6-bf1f0a087f95') works
-I'm FF
-het,,
-hey
-
-dblodgett-usgs to Everyone (10:28 AM)
-@kyle https://lists.ogc.org/mailman/listinfo/hydro.dwg
-
-kyleo to Everyone (10:28 AM)
-https://merit.internetofwater.app/processes/river-runner/map
-
-Jim Kreft to Everyone (10:28 AM)
-I also have to jump in a couple min, sorry!
-
-Eric Boisvert to Everyone (10:30 AM)
-we do have such stuff
-https://geoconnex.ca/gsip/info/catchment/02OJ*CA
-contributingCatchment connects to US
-
-sigagnon to Everyone (10:34 AM)
-https://sta.geosciences.ca/
-
-Eric Boisvert to Everyone (10:35 AM)
-works well outside VPN
-
-kyleo to Everyone (10:36 AM)
-https://files.gitter.im/5a9c2ff9d73408ce4f8fd299/GOsd/image.png
-
-Eric Boisvert to Everyone (10:36 AM)
-Edd Lewis ?
-it's him
-Koala was his shop before joining BGS
+* https://labs.waterdata.usgs.gov/sta/v1.1/
+* https://labs.waterdata.usgs.gov/sta/v1.1/
+* https://lists.ogc.org/mailman/listinfo/hydro.dwg
+* https://merit.internetofwater.app/processes/river-runner/map
+* https://geoconnex.ca/gsip/info/catchment/02OJ*CA
+* https://sta.geosciences.ca/
+* https://files.gitter.im/5a9c2ff9d73408ce4f8fd299/GOsd/image.png
