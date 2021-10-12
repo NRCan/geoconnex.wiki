@@ -66,7 +66,8 @@ Mark:
 
 * NHN group has new  leadership
 
-
+## Actions
+- Next meeting is scheduled for October 12, 2021
 
 
 
