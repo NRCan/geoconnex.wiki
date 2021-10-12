@@ -67,7 +67,7 @@ Simon:
 - working STA provider for pygeoapi 
     - running into some issues, Kyle to assist
 
-### Links from chat:
+## Chat Links
 
 * https://labs.waterdata.usgs.gov/sta/v1.1/
 * https://labs.waterdata.usgs.gov/sta/v1.1/
@@ -76,3 +76,6 @@ Simon:
 * https://geoconnex.ca/gsip/info/catchment/02OJ*CA
 * https://sta.geosciences.ca/
 * https://files.gitter.im/5a9c2ff9d73408ce4f8fd299/GOsd/image.png
+
+## Actions
+- Next meeting is scheduled for November 9, 2021
