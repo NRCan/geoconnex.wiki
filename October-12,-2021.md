@@ -78,4 +78,5 @@ Simon:
 * https://files.gitter.im/5a9c2ff9d73408ce4f8fd299/GOsd/image.png
 
 ## Actions
+- Kyle to send Joost Ben's email so he can be added to the meetings
 - Next meeting is scheduled for November 9, 2021
