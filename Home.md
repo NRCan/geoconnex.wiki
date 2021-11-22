@@ -2,6 +2,7 @@
 
 ## Meeting Minutes
 
+* [November 15, 2021](https://github.com/NRCan/geoconnex/wiki/November-15,-2021)
 * [October 12, 2021](https://github.com/NRCan/geoconnex/wiki/October-12,-2021)
 * [September 14, 2021](https://github.com/NRCan/geoconnex/wiki/September-14,-2021)
 * [August 9, 2021](https://github.com/NRCan/geoconnex/wiki/August-9,-2021)
