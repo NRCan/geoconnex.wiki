@@ -3,8 +3,8 @@
 ## Attending
 
 - Joost van Ulden (NRCan)
-- Eric Boisvert (NRCan)
-- David Blodgett (USGS)
+- ~Eric Boisvert (NRCan)~
+- ~David Blodgett (USGS)~
 - Boyan Brodaric (NRCan)
 - Jim Kreft (USGS)
 - ~Kyle Onda (Duke)~
