@@ -44,4 +44,4 @@ Ben
 * 
 
 ## Actions
-- Next meeting is scheduled for February 8, 2022
+- Next meeting is scheduled for March 8, 2022
